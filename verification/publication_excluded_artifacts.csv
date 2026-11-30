@@ -1,0 +1,2 @@
+artifact,reason
+evidence/process_restart_recovery_v1/corrected_runtime_configuration.pkl,Executable serialization format; retained privately

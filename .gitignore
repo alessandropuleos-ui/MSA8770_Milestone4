@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Temporary database files
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Runtime and temporary files
+runtime/
+recovery/
+testing/
+checkpoints/
+*.partial
+*.log
+
+# Local model caches
+.cache/
+models/

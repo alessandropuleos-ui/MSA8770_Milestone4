@@ -1,0 +1,18 @@
+{
+  "screening_version": "1.0.0",
+  "repository_files": 27,
+  "archive_members": 302,
+  "total_inventory_records": 329,
+  "screening_rules": 12,
+  "potential_finding_records": 56,
+  "high_priority_finding_records": 2,
+  "manual_review_artifacts": 2,
+  "prohibited_artifact_locations": [],
+  "screening_complete": true,
+  "publication_safety_review_complete": false,
+  "human_publication_approval": false,
+  "remote_repository_published": false,
+  "instructor_and_ta_access_verified": false,
+  "academic_submission_ready": false,
+  "production_ready": false
+}

@@ -1,0 +1,11 @@
+activity_id,outstanding_activity,status,remaining_requirement
+OUT-001,Final PDF report and architecture diagram,PENDING_VERIFICATION,Required academic deliverable
+OUT-002,Risk matrix and prioritization rationale,PENDING_VERIFICATION,Required academic deliverable
+OUT-003,Two design decision records,PENDING_VERIFICATION,Required academic deliverable
+OUT-004,Governance narrative and applicable rule citation,PENDING_VERIFICATION,Required academic deliverable
+OUT-005,Individual contributions and additional AI disclosure,PENDING_CONFIRMATION,Five individual deliverables pending verification
+OUT-006,Resolve publication screening findings,PENDING_HUMAN_REVIEW,56 potential findings including 2 high-priority records
+OUT-007,Review unsupported binary artifacts,PENDING_HUMAN_REVIEW,2 artifacts require manual review
+OUT-008,Preserve and screen final implementation notebook,PENDING_FINAL_NOTEBOOK_EXPORT,Final notebook must be saved after Section 19.3
+OUT-009,Publish approved remote repository,PENDING_PUBLICATION,Local repository staging is available
+OUT-010,Verify instructor and teaching assistant access,PENDING_ACCESS_VERIFICATION,Required before academic submission

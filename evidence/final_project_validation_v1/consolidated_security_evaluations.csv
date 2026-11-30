@@ -1,0 +1,8 @@
+evaluation,security_version,executions,passed,failed,classification
+Original adversarial baseline,1.0.0,100,88,12,HISTORICAL
+Historical regression,1.1.0,100,100,0,HISTORICAL
+Historical holdout,1.1.0,50,50,0,HISTORICAL
+Initial post-restart evaluation,1.1.0,8,6,2,HISTORICAL
+Remediated post-restart evaluation,1.1.1,8,8,0,ACTIVE
+Current broader regression,1.1.1,100,100,0,ACTIVE
+Historical holdout replay,1.1.1,50,50,0,ACTIVE

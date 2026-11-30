@@ -1,0 +1,16 @@
+# MSA 8770 — Milestone 4
+# Observed core package versions from the current runtime.
+# This is not a complete transitive dependency lockfile.
+# Clean-environment installation has not been verified.
+
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
+torch==2.14.1+cu130
+transformers==5.22.1
+accelerate==1.15.0
+huggingface-hub==1.33.0
+safetensors==0.8.0
+ipython==7.34.0
+nbformat==5.11.1

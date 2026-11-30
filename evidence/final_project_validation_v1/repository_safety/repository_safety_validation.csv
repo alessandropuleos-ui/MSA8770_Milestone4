@@ -1,0 +1,17 @@
+validation_check,result
+Section 19.1 completed,PASS
+Prepared repository available,PASS
+All staged repository files inventoried,PASS
+Evidence archive members inventoried,PASS
+Credential and privacy screening rules configured,PASS
+Notebook included in screening,PASS
+Archived databases included in screening,PASS
+Potential findings documented without matched values,PASS
+Unsupported artifacts explicitly identified,PASS
+Prohibited filename screening completed,PASS
+Publication checklist documented,PASS
+Original evidence package preserved,PASS
+Active security configuration preserved,PASS
+Operational database unchanged,PASS
+Remote publication not overstated,PASS
+Publication approval not overstated,PASS

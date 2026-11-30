@@ -1,0 +1,12 @@
+requirement,status
+Repository inventory completed,COMPLETE
+Automated credential and privacy screening,COMPLETE
+Evidence archive members screened,COMPLETE
+Prohibited artifact review,NO_FILENAME_MATCHES
+Potential credential findings resolved,PENDING_HUMAN_REVIEW
+Synthetic fixture provenance confirmed,PENDING_HUMAN_REVIEW
+Binary and unsupported artifacts reviewed,PENDING_HUMAN_REVIEW
+Final notebook added to repository,PENDING_SECTION_19_3
+Final publication approval,PENDING
+Remote repository published,PENDING
+Instructor and TA access verified,PENDING

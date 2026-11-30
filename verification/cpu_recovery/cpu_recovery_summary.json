@@ -1,0 +1,20 @@
+{
+  "recovery_complete": true,
+  "recovery_scope": "Final assessment utilities and security configuration",
+  "historical_validation_records": 7,
+  "historical_validation_checks": 132,
+  "operational_tables_verified": 12,
+  "operational_audit_records": 53,
+  "operational_database_content_sha256": "dc356fc1618dc78b822b697e1a0976664bc8cea712518a8877336ae9810ab82d",
+  "security_version": "1.1.1",
+  "security_configuration_fingerprint": "cf7c6cca1294e976409ca18c501f54154a4ccc1eb5b21828c94ac6409ca01e60",
+  "runtime_dependencies_available": 25,
+  "runtime_dependencies_required": 25,
+  "recovery_validation_checks": 18,
+  "recovery_validation_passed": 18,
+  "historical_evaluations_repeated": false,
+  "language_model_reloaded": false,
+  "full_application_runtime_reconstructed": false,
+  "clean_environment_reproduction_verified": false,
+  "production_ready": false
+}

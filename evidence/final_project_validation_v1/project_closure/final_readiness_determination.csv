@@ -1,0 +1,11 @@
+assessment_area,determination,rationale
+Technical implementation,COMPLETE_WITHIN_DEFINED_PROJECT_SCOPE,Implementation and supporting evidence available
+Security controls,VERIFIED_WITHIN_TESTED_SCOPE,158/158 evaluations passed under version 1.1.1
+Durable workflow and restart recovery,VERIFIED_WITHIN_TESTED_SCOPE,Actual process-restart recovery demonstrated
+External execution,SIMULATED,No real external delivery demonstrated
+Evidence integrity,INDEPENDENTLY_VERIFIED,301/301 manifested artifacts verified
+Repository preparation,LOCAL_STAGING_COMPLETE,Remote publication remains pending
+Publication safety,HUMAN_REVIEW_REQUIRED,Automated screening completed but not cleared
+Clean-environment reproduction,NOT_ESTABLISHED,Historical evidence preserved; full rerun not performed
+Production readiness,NOT_READY,Simulated boundaries and security generalization limitations
+Academic submission readiness,PENDING_FINAL_DELIVERABLES,"Written report, publication, and access remain outstanding"

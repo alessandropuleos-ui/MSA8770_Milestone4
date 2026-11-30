@@ -1,0 +1,5 @@
+criterion,available_points,requirement_ids,evidence_status,remaining_requirement
+Risk identification,3,M4-002,SUPPORTING_EVIDENCE_AVAILABLE,Final risk matrix and prioritization rationale
+Controls and test evidence,4,M4-003,VERIFIED_WITHIN_TESTED_SCOPE,Representative test cases summarized in final PDF
+Governance and readiness,2,M4-004,SUPPORTING_EVIDENCE_AVAILABLE,Final governance narrative and authoritative citation
+"Architecture, decisions, and contributions",1,M4-001; M4-005,SUPPORTING_EVIDENCE_AVAILABLE,"Final diagram, decision records, and confirmed individual contributions"

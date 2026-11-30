@@ -1,0 +1,15 @@
+validation_check,result
+Final repository assembled,PASS
+Synthetic-data confirmation recorded,PASS
+Independent publication verifier successful,PASS
+All 300 publication evidence artifacts verified,PASS
+Publication archive checksum verified,PASS
+Publication notebook source preserved,PASS
+Publication notebook outputs removed,PASS
+Final repository screening completed,PASS
+No executable pickle files in repository,PASS
+No matched sensitive values disclosed,PASS
+Original notebook preserved,PASS
+Original evidence archive preserved,PASS
+Operational database preserved,PASS
+Remote publication not overstated,PASS

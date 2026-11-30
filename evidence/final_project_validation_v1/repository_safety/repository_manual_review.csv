@@ -1,0 +1,3 @@
+artifact_location,file_size_bytes,artifact_type,screening_status
+evidence/MSA8770_M4_Evidence_Package_v1.zip::evidence/c4bd5479-7048-4dad-ac42-1e6af6c58c1c/cloud_cost_trends.png,167041,ARCHIVE_MEMBER,MANUAL_REVIEW_REQUIRED
+evidence/MSA8770_M4_Evidence_Package_v1.zip::evidence/process_restart_recovery_v1/corrected_runtime_configuration.pkl,6894,ARCHIVE_MEMBER,MANUAL_REVIEW_REQUIRED

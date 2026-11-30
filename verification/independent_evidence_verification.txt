@@ -1,0 +1,9 @@
+Archive SHA-256: bfc02435cb3b97fb480aa86ceca535096f6b006bf39cbc3cd2cf7a28d26b641d
+Manifested artifacts: 301
+Archive members: 302
+Verified artifact hashes: 301
+Verified artifact sizes: 301
+Evidence integrity verified: True
+Behavioral reproduction performed: False
+Production readiness established: False
+[PASS] Independent evidence verification complete.

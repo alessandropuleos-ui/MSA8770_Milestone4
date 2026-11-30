@@ -1,0 +1,13 @@
+submission_id,requirement,status,evidence
+SUB-001,Updated implementation code,AVAILABLE,M4_Post_Section_18.ipynb
+SUB-002,Control tests and supporting evidence,VERIFIED,Consolidated evidence package; Sections 15–17
+SUB-003,Final PDF report of four to six pages,PENDING_VERIFICATION,Final written report
+SUB-004,Required PDF naming convention,PENDING_VERIFICATION,M4_Team2_CostSpikeAssistant.pdf
+SUB-005,Updated architecture diagram,PENDING_VERIFICATION,Final architecture diagram
+SUB-006,Two design decision records,PENDING_VERIFICATION,Final control decision records
+SUB-007,Remote repository link,PENDING_PUBLICATION,Remote repository URL
+SUB-008,Instructor and teaching assistant access,PENDING_ACCESS_VERIFICATION,Repository access confirmation
+SUB-009,No real credentials or private data,PENDING_SAFETY_REVIEW,Section 19.2 publication safety assessment
+SUB-010,Synthetic sensitive-data test values,DOCUMENTED_PENDING_SAFETY_REVIEW,Security evaluation fixtures and test methodology
+SUB-011,Individual contribution evidence,PENDING_CONFIRMATION,Team contribution documentation
+SUB-012,AI-use disclosure,DOCUMENTED,Section 18.3; additional member use unconfirmed

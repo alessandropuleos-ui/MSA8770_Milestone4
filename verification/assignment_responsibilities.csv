@@ -1,0 +1,6 @@
+requirement_id,requirement,primary_owner,supporting_owners,expected_deliverable
+M4-001,Update your architecture,Iliyan Charaniya,Alessandro Puleo; Meher Fatima; Michelle Adamson,"Updated architecture diagram, architectural changes, instructor feedback addressed, and two design decision records"
+M4-002,Identify the risks,Jaron Woods,Alessandro Puleo,System-specific risk assessment matrix and top-two-risk prioritization rationale
+M4-003,Implement and test two controls,Alessandro Puleo,Meher Fatima; Michelle Adamson,"Implemented security controls, blocked and normal test cases, expected and actual outcomes, and supporting enforcement evidence"
+M4-004,Governance and readiness,Zahra Kallakuri,Alessandro Puleo,"System responsibility, applicable rules, monitoring, shutdown procedures, readiness determination, and remaining risks"
+M4-005,Contributions and AI-use disclosure,Alessandro Puleo,All team members,"Individual contribution descriptions, supporting evidence, and transparent AI-use disclosure"
